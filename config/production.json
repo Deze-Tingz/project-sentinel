@@ -1,0 +1,117 @@
+{
+  "app": {
+    "name": "Sentinel Security Platform",
+    "version": "1.0.0",
+    "build": 1,
+    "environment": "production",
+    "debug_mode": false,
+    "developer_mode": false
+  },
+  "security": {
+    "enable_signature_verification": true,
+    "require_admin_privileges": true,
+    "enable_tamper_protection": true,
+    "secure_memory_allocation": true,
+    "data_encryption_at_rest": true
+  },
+  "ml_model": {
+    "model_file": "sentinel_threat_detector_v1.0.0.tflite",
+    "confidence_threshold": 0.7,
+    "max_inference_time_ms": 100,
+    "enable_model_updates": true,
+    "model_cache_size_mb": 32,
+    "feature_extraction_timeout_ms": 5000
+  },
+  "scanning": {
+    "max_file_size_mb": 100,
+    "scan_archives": true,
+    "scan_network_drives": false,
+    "real_time_protection": true,
+    "auto_quarantine_threshold": 0.8,
+    "max_concurrent_scans": 4,
+    "scan_timeout_seconds": 300
+  },
+  "quarantine": {
+    "encryption_algorithm": "AES-256-GCM",
+    "max_quarantine_files": 1000,
+    "retention_days": 30,
+    "secure_deletion_passes": 3,
+    "auto_cleanup_enabled": true,
+    "quarantine_size_limit_mb": 1024
+  },
+  "updates": {
+    "check_interval_hours": 6,
+    "auto_download": true,
+    "auto_install": false,
+    "signature_verification": "ed25519",
+    "update_server": "https://updates.sentinelsecurity.com",
+    "fallback_servers": [
+      "https://updates-cdn.sentinelsecurity.com",
+      "https://updates-backup.sentinelsecurity.com"
+    ],
+    "public_key_fingerprint": "ABC123DEF456..."
+  },
+  "logging": {
+    "level": "INFO",
+    "max_log_files": 7,
+    "max_log_size_mb": 10,
+    "enable_performance_logging": true,
+    "enable_security_event_logging": true,
+    "log_to_file": true,
+    "log_to_console": false,
+    "sensitive_data_masking": true
+  },
+  "ui": {
+    "theme": "dark",
+    "enable_animations": true,
+    "orb_particle_effects": true,
+    "minimize_to_tray": true,
+    "show_notifications": true,
+    "notification_timeout_seconds": 10,
+    "language": "en_US"
+  },
+  "privacy": {
+    "telemetry_enabled": false,
+    "crash_reporting": false,
+    "usage_analytics": false,
+    "data_collection_consent_required": true,
+    "local_processing_only": true
+  },
+  "performance": {
+    "enable_performance_monitoring": true,
+    "memory_limit_mb": 512,
+    "cpu_limit_percent": 25,
+    "disk_cache_size_mb": 64,
+    "network_timeout_seconds": 30,
+    "ui_refresh_rate_hz": 60
+  },
+  "integrations": {
+    "windows_defender": {
+      "enabled": true,
+      "exclusion_requests": true
+    },
+    "system_tray": {
+      "enabled": true,
+      "show_status": true,
+      "context_menu": true
+    },
+    "windows_security_center": {
+      "register_as_antivirus": true,
+      "report_status": true
+    }
+  },
+  "advanced": {
+    "enable_debug_logs": false,
+    "crash_dump_collection": false,
+    "experimental_features": false,
+    "beta_updates": false,
+    "developer_api": false
+  },
+  "compliance": {
+    "data_residency": "local",
+    "gdpr_compliance": true,
+    "ccpa_compliance": true,
+    "data_retention_policy": "30_days",
+    "audit_logging": true
+  }
+}

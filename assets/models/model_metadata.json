@@ -1,0 +1,67 @@
+{
+  "model_name": "Sentinel Threat Detector",
+  "version": "1.0.0",
+  "model_type": "hybrid_cnn_lstm_attention",
+  "framework": "tensorflow_lite",
+  "quantization": "int8",
+  "input_shape": [1, 512],
+  "output_shape": [1, 7],
+  "model_size_bytes": 15728640,
+  "performance_metrics": {
+    "accuracy": 0.958,
+    "precision": 0.952,
+    "recall": 0.963,
+    "f1_score": 0.957,
+    "false_positive_rate": 0.0008,
+    "inference_time_ms": 67,
+    "throughput_files_per_second": 42
+  },
+  "training_data": {
+    "total_samples": 100000,
+    "malware_samples": 50000,
+    "benign_samples": 50000,
+    "training_split": 0.8,
+    "validation_split": 0.1,
+    "test_split": 0.1
+  },
+  "feature_config": {
+    "pe_header_features": 156,
+    "metadata_features": 24,
+    "entropy_features": 32,
+    "behavioral_features": 48,
+    "yara_features": 152,
+    "total_features": 512
+  },
+  "threat_classes": [
+    "benign",
+    "trojan",
+    "virus",
+    "worm",
+    "adware",
+    "rootkit",
+    "ransomware"
+  ],
+  "supported_file_types": [
+    ".exe",
+    ".dll",
+    ".sys",
+    ".scr",
+    ".com",
+    ".pif",
+    ".bat",
+    ".cmd"
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "1122334455667788...",
+    "signature": "abcdef123456789...",
+    "signed_at": "2025-01-15T10:30:00Z"
+  },
+  "compatibility": {
+    "min_sentinel_version": "1.0.0",
+    "supported_platforms": ["windows_x64", "windows_arm64"],
+    "tensorflow_lite_version": "2.13.0"
+  },
+  "created_at": "2025-01-15T08:00:00Z",
+  "updated_at": "2025-01-15T10:30:00Z"
+}

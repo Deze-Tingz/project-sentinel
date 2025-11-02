@@ -1,0 +1,108 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Windows specific
+windows/runner/Debug/
+windows/runner/Profile/
+windows/runner/Release/
+windows/flutter/
+*.exp
+*.lib
+*.pdb
+
+# ML Models (too large for git)
+assets/models/*.tflite
+assets/models/*.pb
+assets/models/*.h5
+
+# Training data and logs
+training/datasets/
+training/logs/
+training/models/
+*.pkl
+*.npz
+
+# Security keys and certificates (NEVER commit)
+*.key
+*.pem
+*.p12
+*.pfx
+keys/
+certificates/
+signatures/private/
+
+# Environment and configuration
+.env
+.env.local
+.env.production
+config.local.json
+
+# Quarantine storage (sensitive data)
+quarantine/
+temp_quarantine/
+
+# Logs
+logs/
+*.log
+sentinel.log*
+
+# Build artifacts
+dist/
+out/
+*.exe
+*.msi
+*.dmg
+*.deb
+*.rpm
+
+# Database files (local only)
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache directories
+.cache/
+node_modules/
